@@ -1,3 +1,8 @@
+
+<a href="https://powerbi.microsoft.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+</a>
+
 # Botteleneck
 Analyse des ventes, des marges et des stocks avec Python – Version améliorée grâce à l’IA
 # Bottleneck — amélioration du projet 6 (comparaison notebook personnel / notebook IA)
